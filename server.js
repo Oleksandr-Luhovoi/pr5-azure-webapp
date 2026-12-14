@@ -1,6 +1,6 @@
 const http = require('http');
 
-const VERSION = 1;
+const VERSION = 2;
 const port = process.env.PORT || 8080;
 
 function page() {
